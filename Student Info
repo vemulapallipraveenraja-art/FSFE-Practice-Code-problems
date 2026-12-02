@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Student Information Portal</title>
+</head>
+
+<body>
+
+    <h1 align="center">jntu COLLEGE OF ENGINEERING</h1>
+    <h3 align="center">Student Academic Information Portal</h3>
+
+    <hr>
+
+    <h2>Student Information</h2>
+
+    <p>
+        <b>Name:</b> <i>Bhuvan</i><br>
+        <b>Roll Number:</b> 211<br>
+        <b>Department:</b> <u>Computer Science</u><br>
+        <b>Academic Year:</b> second Year<br>
+        <strong>Status: Active Student</strong>
+    </p>
+
+    <hr>
+
+    <h2>Academic Subjects</h2>
+
+    <p><b>Subjects Studying:</b></p>
+
+    <ol>
+        <li>Java Programming</li>
+        <li>HTML</li>
+        <li>Operating Systems</li>
+        <li>Database Management Systems</li>
+    </ol>
+
+    <hr>
+
+    <h2>Laboratory Facilities</h2>
+
+    <p><b>Available College Laboratories:</b></p>
+
+    <ul>
+        <li>Java Lab</li>
+        <li>Computer Lab</li>
+        <li>Networking Lab</li>
+        <li>Project Lab</li>
+    </ul>
+
+    <hr>
+
+    <h2>Programming Languages</h2>
+
+    <dl>
+        <dt><b>Java</b></dt>
+        <dd>Object-Oriented Programming Language</dd>
+
+        <dt><b>Python</b></dt>
+        <dd>High-Level Programming Language</dd>
+
+        <dt><b>C</b></dt>
+        <dd>Procedural Programming Language</dd>
+    </dl>
+
+    <hr>
+
+    <h3 align="center">
+        <strong>Thank You!</strong>
+    </h3>
+
+    <p align="center">
+        <i>Learning Today, Leading Tomorrow.</i>
+    </p>
+
+</body>
+</html>
